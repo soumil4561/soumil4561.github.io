@@ -32,7 +32,8 @@ const tailwindcssConfig = {
         border: "var(--border)",
         borderHover: "var(--border-hover)",
         inverse: "var(--inverse)",
-        textMuted: "var(--text-muted)"
+        textMuted: "var(--text-muted)",
+        textSemiMuted: "var(--text-semi-muted)",
       },
       typography: {
         DEFAULT: {

@@ -71,27 +71,46 @@ I am passionate about continuous learning, exploring new technologies, and shari
   education: [
     {
       degree: "B.Tech.",
-      institution: "Indian Insitute of Information Technology, Vadodara",
+      institution: "Indian Institute of Information Technology, Vadodara",
       major: "Computer Science and Engineering",
       startDate: "2021-08",
       endDate: "2025-06",
-      description:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mauris ante, gravida a ex vel, sodales ullamcorper quam. Morbi et ligula nec eros tempor tincidunt non pellentesque mi.",
+      cgpa: "8.31",
+      coursework: [
+        "Data Structures and Algorithms",
+        "Information Retrieval",
+        "Cryptography and Network Security",
+        "Artificial Intelligence",
+        "Computer Networks",
+        "Operating Systems",
+        "Database Management Systems",
+        "OOPS Programming",
+        "Software Engineering",
+        "Linear Algebra",
+        "Discrete Mathematics",
+        "Probability and Statistics",
+        "Numerical Techniques",
+      ],
     },
   ],
-  // TODO: replace placeholders with real certifications
   certifications: [
     {
-      name: "Professional Cloud Architect",
-      issuer: "Google Cloud",
-      year: 2025,
-      link: "https://www.credly.com/",
+      name: "Professional Cloud Developer",
+      issuer: "Google",
+      year: 2026,
+      link: "https://www.credly.com/badges/af4da5b0-3235-40fd-8c4e-575617ff9051/public_url",
     },
     {
-      name: "Solutions Architect Associate",
-      issuer: "AWS",
+      name: "Cloud Digital Leader Certification",
+      issuer: "Google",
       year: 2025,
-      link: "https://www.credly.com/",
+      link: "https://www.credly.com/badges/3a84207e-28fa-44c9-a71c-a949b36a1ef1/public_url",
+    },
+    {
+      name: "Fundamentals of Deep Learning",
+      issuer: "NVIDIA",
+      year: 2024,
+      link: "https://learn.nvidia.com/certificates?id=yw664Ib5REiOmFnu3xobRw",
     },
   ],
   projects: [
@@ -129,9 +148,9 @@ I am passionate about continuous learning, exploring new technologies, and shari
     },
     {
       backgroundImage: "/blog/first-post/dock.png",
-      link: "https://www.google.com",
-      subtitle: "web app",
-      title: "Stone",
+      link: "https://github.com/soumil4561/hephasteus",
+      subtitle: "Image Processor",
+      title: "Hephaestus",
       description: "This is the stone project",
       techTags: ["NextJS", "NodeJS", "redis", "postgressql", "GCP"],
     },
@@ -213,29 +232,46 @@ I am passionate about continuous learning, exploring new technologies, and shari
   },
   experience: [
     {
-      title: "Software Engineer",
+      title: "Software Engineer (Full-time)",
       subtitle: "Searce",
+      location: "Hybrid, Bangalore",
       startDate: "2025-07",
       endDate: null,
-      description:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mauris ante, gravida a ex vel, sodales ullamcorper quam. Morbi et ligula nec eros tempor tincidunt non pellentesque mi. Vivamus eros leo, ultrices quis accumsan eget, hendrerit sit amet augue. Duis blandit malesuada velit, ac vulputate lorem pharetra nec. Proin placerat tristique libero, vitae luctus ex laoreet at. Nullam ullamcorper, leo vel ultricies ullamcorper, ligula arcu lacinia ligula, et imperdiet ante leo mattis tortor. Sed vitae orci vitae quam aliquam pulvinar. Quisque sed ",
-      timeline: "July 2025-Present",
+      description: [
+        "Architected the core entitlement lifecycle service for an enterprise client's Google Cloud Marketplace listings, handling automated SaaS provisioning, usage tracking, tier transitions, and renewals.",
+        "Architected a Go-based, DAG workflow/reconciliation engine to track dependent resource states across multi-step processes, implementing automated rollback and recovery logic that prevented state corruption during partial failures.",
+        "Owned Vue 3 frontend work for core app workflows, building reusable UI components and using Figma MCP to cut down design-to-engineering handoff times.",
+        "Worked on a large-scale GCP migration project for a B2B SaaS client, optimizing infrastructure for scalability and performance.",
+        "Written event pipeline in dataflow and apache beam for event-routing across highly interconnected event-driven systems.",
+        "Worked on an internal pre-sale solutioning tool to cut solutioning efforts by optimizing document and POC generation workflows.",
+      ],
+      timeline: "July 2025 - Present",
     },
     {
-      title: "This is title 2",
-      subtitle: "this is subtitle 2",
-      timeline: "Jan 2025-Jun 2025",
-      description:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mauris ante, gravida a ex vel, sodales ullamcorper quam. Morbi et ligula nec eros tempor tincidunt non pellentesque mi. Vivamus eros leo, ultrices quis accumsan eget, hendrerit sit amet augue. Duis blandit malesuada velit, ac vulputate lorem pharetra nec. Proin placerat tristique libero, vitae luctus ex laoreet at. Nullam ullamcorper, leo vel ultricies ullamcorper, ligula arcu lacinia ligula, et imperdiet ante leo mattis tortor. Sed vitae orci vitae quam aliquam pulvinar. Quisque sed ",
+      title: "Associate Software Engineer (Intern)",
+      subtitle: "Searce",
+      location: "On-Site, Bangalore",
+      timeline: "Jan 2025 - Jun 2025",
+      description: [
+        "Implemented features for a FastAPI backend on a client-facing healthcare platform, enabling geolocation-based clinician discovery and dynamic scheduling.",
+        "Developed a Member Portal for an interbank network, enabling secure employee onboarding, document management, RBAC etc.",
+      ],
       startDate: "2025-01",
       endDate: "2025-06",
     },
-    // {
-    //   title: "This is title 1",
-    //   subtitle: "this is subtitle 1",
-    //   description:
-    //     "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mauris ante, gravida a ex vel, sodales ullamcorper quam. Morbi et ligula nec eros tempor tincidunt non pellentesque mi. Vivamus eros leo, ultrices quis accumsan eget, hendrerit sit amet augue. Duis blandit malesuada velit, ac vulputate lorem pharetra nec. Proin placerat tristique libero, vitae luctus ex laoreet at. Nullam ullamcorper, leo vel ultricies ullamcorper, ligula arcu lacinia ligula, et imperdiet ante leo mattis tortor. Sed vitae orci vitae quam aliquam pulvinar. Quisque sed ",
-    // },
+    {
+      title: "Software Engineering Intern",
+      subtitle: "Multiplayr",
+      location: "Remote, Bangalore",
+      timeline: "May 2024 - Jul 2024",
+      description: [
+        "Reconstructed the Discover Search API, resulting in a 30% reduction in API response times.",
+        "Implemented endpoint caching using Redis to reduce server response times by upto 90%.",
+        "Integration of Game APIs into backend logic for tournament management and bracket updates.",
+      ],
+      startDate: "2024-05",
+      endDate: "2024-07",
+    },
   ],
 };
 

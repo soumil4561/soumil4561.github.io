@@ -12,7 +12,8 @@
     "build": "npm run build-index && next build",
     "start": "next start",
     "lint": "eslint",
-    "lint:fix": "eslint --fix"
+    "lint:fix": "eslint --fix",
+    "build-image": "docker buildx build --target production -t portfolio ."
   },
   "repository": {
     "type": "git",

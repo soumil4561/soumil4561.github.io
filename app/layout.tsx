@@ -52,7 +52,7 @@ export default function RootLayout({
         />
       )}
 
-      <body className="transition-colors duration-300">
+      <body className="transition-colors duration-300 vc-init">
         <ClientProviders>
           <div className="bg-background text-foreground min-h-screen">
             <div className="relative flex flex-col min-h-screen">
