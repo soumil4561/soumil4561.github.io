@@ -29,7 +29,7 @@ COPY out/ ./out/
 # ==================================================
 # Stage 3: Common Nginx base
 # ==================================================
-FROM nginx:alpine AS nginx-base
+FROM nginx:alpine-slim AS nginx-base
 
 RUN rm -rf /usr/share/nginx/html/*
 

@@ -11,6 +11,7 @@ export type ProjectContentViewerProps = {
   link: string;
   techTags: string[];
   variant: ViewerVariant;
+  backgroundImage: string;
 };
 
 function GithubLinkerButton({
@@ -44,7 +45,7 @@ export default function ProjectContentViewer(props: ProjectContentViewerProps) {
           priority
           alt="Some background picture"
           className="object-cover"
-          src="/blog/first-post/dock.png"
+          src={`/${props.backgroundImage}`}
         />
       </div>
       <div className="p-8 flex flex-col gap-2">
