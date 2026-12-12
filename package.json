@@ -13,7 +13,8 @@
     "start": "next start",
     "lint": "eslint",
     "lint:fix": "eslint --fix",
-    "build-image": "docker buildx build --target production -t portfolio ."
+    "build-image": "docker buildx build --target production -t portfolio .",
+    "assets:generate": "bash scripts/assets-generate.sh"
   },
   "repository": {
     "type": "git",

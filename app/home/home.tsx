@@ -25,7 +25,7 @@ export default function Home() {
             className="object-cover rounded-xs"
             priority={true}
             sizes="(max-width: 768px) 100vw, 50vw"
-            src="/picture4.jpg"
+            src="/images/hero/hero.webp"
           />
         </div>
 

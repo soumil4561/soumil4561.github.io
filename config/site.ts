@@ -115,7 +115,7 @@ I am passionate about continuous learning, exploring new technologies, and shari
   ],
   projects: [
     {
-      backgroundImage: "eos.jpg",
+      backgroundImage: "images/projects/eos.webp",
       link: "https://www.google.com",
       subtitle: "Terminal App",
       title: "Eos",
@@ -124,7 +124,7 @@ I am passionate about continuous learning, exploring new technologies, and shari
       tag: "Ongoing",
     },
     {
-      backgroundImage: "atlas.jpg",
+      backgroundImage: "images/projects/atlas.webp",
       link: "https://github.com/soumil4561/soumil4561.github.io",
       subtitle: "portfolio",
       title: "Atlas",
@@ -133,7 +133,7 @@ I am passionate about continuous learning, exploring new technologies, and shari
       tag: "Ongoing",
     },
     {
-      backgroundImage: "athena.jpg",
+      backgroundImage: "images/projects/athena.webp",
       link: "https://github.com/soumil4561/turnstile-email-proxy",
       subtitle: "serverless proxy",
       title: "Aegis",
@@ -147,7 +147,7 @@ I am passionate about continuous learning, exploring new technologies, and shari
       ],
     },
     {
-      backgroundImage: "hephaestus.jpg",
+      backgroundImage: "images/projects/hephaestus.webp",
       link: "https://github.com/soumil4561/hephasteus",
       subtitle: "Image Proc",
       title: "Hephaestus",

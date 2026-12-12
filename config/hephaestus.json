@@ -1,0 +1,20 @@
+{
+  "defaults": {
+    "format": "webp",
+    "quality": 85
+  },
+  "overrides": {
+    "projects/hephaestus.jpg": {
+      "format": "webp",
+      "quality": 90
+    },
+    "projects/athena.jpg": {
+      "format": "webp",
+      "quality": 95
+    },
+    "projects/atlas.jpg": {
+      "format": "webp",
+      "quality": 75
+    }
+  }
+}

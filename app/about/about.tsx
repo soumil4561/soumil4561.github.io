@@ -21,7 +21,7 @@ export default function About() {
             className="w-full h-auto object-contain"
             height={1600}
             sizes="(max-width: 768px) 100vw, 1200px"
-            src="/picture8.jpeg"
+            src="/images/about/about.webp"
             width={1200}
           />
         </div>

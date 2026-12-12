@@ -174,7 +174,7 @@ export default function Contact() {
               fill
               alt="some photo"
               className="object-cover rounded-xs"
-              src="/picture7.png"
+              src="/images/contact/contact.webp"
             />
           </div>
         </div>
