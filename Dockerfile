@@ -3,6 +3,8 @@
 # ==================================================
 FROM node:26-alpine AS builder
 
+RUN apk add --no-cache bash ca-certificates coreutils curl flock
+
 WORKDIR /app
 
 COPY package*.json ./
@@ -12,6 +14,7 @@ RUN npm ci
 
 COPY . .
 
+RUN npm run assets:generate
 RUN npm run build
 
 
