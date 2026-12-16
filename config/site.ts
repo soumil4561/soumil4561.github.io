@@ -59,7 +59,7 @@ export const siteConfig = {
     linkedin: "https://linkedin.com/in/soumil4561",
     mail: "mailto:soumil4561@gmail.com",
     pgp: "/soumil4561-pubkey.asc",
-    resume: "/resume.pdf",
+    resume: "https://soumil4561.github.io/resume-forge/Soumil_Singh_Resume.pdf",
     // docs: "https://soumil4561.github.io",
   },
   extendedDescription: `I’m Soumil Singh, a software engineer currently based in Bangalore, who enjoys building efficient, scalable systems and exploring how things work under the hood.\n
@@ -158,7 +158,7 @@ I am passionate about continuous learning, exploring new technologies, and shari
   skills: [
     {
       name: "Languages",
-      items: ["JavaScript", "Java", "C++", "Go", "TypeScript", "C", "Python"],
+      items: ["Java", "Go", "JavaScript", "TypeScript", "C++", "C", "Python"],
     },
     {
       name: "Databases",
@@ -206,7 +206,7 @@ I am passionate about continuous learning, exploring new technologies, and shari
         logoSlug: "linkedin",
       },
       resume: {
-        link: "/resume.pdf",
+        link: "https://soumil4561.github.io/resume-forge/Soumil_Singh_Resume.pdf",
         hidden: false,
         logoSlug: "pdf",
       },
