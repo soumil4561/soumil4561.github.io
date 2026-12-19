@@ -28,7 +28,7 @@ flock 9
 temp_dir="$(mktemp -d "$bin_dir/.download.XXXXXX")"
 checksum_file="$temp_dir/checksum"
 downloaded_binary="$temp_dir/$asset"
-trap 'rm -f -- "$checksum_file" "$downloaded_binary"; rmdir -- "$temp_dir"' EXIT
+trap 'rm -rf -- "$temp_dir"' EXIT
 
 download_asset "$asset.sha256" "$checksum_file"
 expected_sha="$(awk -v asset="$asset" '$2 == asset || $2 == "*" asset { print $1 }' "$checksum_file")"
@@ -66,5 +66,14 @@ printf 'Generating images from assets/images into public/images.\n'
   --input-dir "$repo_dir/assets/images" \
   --output-dir "$repo_dir/public/images" \
   --config "$repo_dir/config/hephaestus.json" \
+  --jobs 4
+
+printf 'Generating blog images from content/blog into public/blog.\n'
+cd "$repo_dir"
+node scripts/blog-assets.js "$temp_dir/blog"
+"$binary" batch \
+  --input-dir "$temp_dir/blog" \
+  --output-dir "$repo_dir/public/blog" \
+  --config "$repo_dir/config/hephaestus-blog.json" \
   --jobs 4
 printf 'Image generation complete.\n'

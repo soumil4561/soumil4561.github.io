@@ -4,16 +4,17 @@ import { serialize } from "next-mdx-remote-client/serialize";
 import { notFound } from "next/navigation";
 
 import MDXRenderer from "@/components/mdx/MDXRenderer";
-import { getAllPosts, getPostBySlug } from "@/lib/blog/posts";
+import { getAllPosts, getPostBySlug, isPublished } from "@/lib/blog/posts";
 
 import { ShowBlogInfo } from "./blog-info";
 
 export async function generateStaticParams() {
   const posts = await getAllPosts();
 
-  return posts
-    .filter((p) => p.frontmatter.published)
-    .map((p) => ({ slug: p.slug }));
+  const params = posts.filter(isPublished).map(({ slug }) => ({ slug }));
+
+  // Next.js static export requires at least one parameter even with no posts.
+  return params.length ? params : [{ slug: ".empty" }];
 }
 
 export default async function BlogPost({
@@ -22,10 +23,12 @@ export default async function BlogPost({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+
+  if (slug === ".empty") notFound();
+
   const post = await getPostBySlug(slug);
 
-  // check if post not found or is not published?
-  if (post == null || !post.frontmatter.published) {
+  if (!post || !isPublished(post)) {
     notFound();
   }
 

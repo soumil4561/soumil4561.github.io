@@ -59,11 +59,18 @@ const tailwindcssConfig = {
             },
 
             // Inline code
-            "&& code": {
-              fontFamily: "var(--font-code)",
+            ":not(pre) > code": {
+              fontFamily: "var(--font-mono)",
+              color: "var(--primary)",
               backgroundColor: "var(--background-secondary)",
               padding: "0.2rem 0.4rem",
               borderRadius: "0.3rem",
+            },
+            "code::before": {
+              content: "none",
+            },
+            "code::after": {
+              content: "none",
             },
 
             // Blockquotes
@@ -94,10 +101,6 @@ const tailwindcssConfig = {
             },
 
             "&& pre": {
-              backgroundColor: "var(--background-secondary)",
-            },
-
-            "&& code": {
               backgroundColor: "var(--background-secondary)",
             },
 

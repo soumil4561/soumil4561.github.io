@@ -26,13 +26,15 @@ export default function BlogPreview(post: BlogItemMetadata) {
       "
         href={`/blog/${post.slug}`}
       >
-        <Image
-          alt="/blog/first-post/dock.png" //should have a default fallback here
-          className="mb-4 object-cover"
-          height={1000}
-          src="/blog/first-post/dock.png" //autofixable when frontmatter will ship it
-          width={1000}
-        />
+        {post.cover && (
+          <Image
+            alt=""
+            className="mb-4 object-cover"
+            height={1000}
+            src={post.cover}
+            width={1000}
+          />
+        )}
 
         <h6 className="uppercase mb-4 font-light opacity-70">{post.date}</h6>
 

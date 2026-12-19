@@ -41,6 +41,9 @@ jobs:
       - name: Run test
         run: npm run test:ci
 
+      - name: Generate image assets
+        run: npm run assets:generate
+
       - name: Build static site
         run: npm run build
         env:
